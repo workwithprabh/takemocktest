@@ -1,18 +1,18 @@
 # Search Console report — takemocktest.com
 
-Generated 2026-11-23 17:29 UTC by `scripts/gsc-query.py report` (see `.github/workflows/gsc-report.yml`).
-Window: last 90 days (2026-08-25 to 2026-11-23). Search Analytics data lags 2-3 days, so the
+Generated 2026-11-30 18:29 UTC by `scripts/gsc-query.py report` (see `.github/workflows/gsc-report.yml`).
+Window: last 90 days (2026-09-01 to 2026-11-30). Search Analytics data lags 2-3 days, so the
 most recent few days are typically undercounted or missing.
 
 ## Totals
 
 | Clicks | Impressions | CTR | Avg. position |
 |---|---|---|---|
-| 3 | 117 | 2.56% | 31.5 |
+| 1 | 124 | 0.81% | 33.2 |
 
-The page table below sums to 318 impressions against the 117 above, a gap of 201. Both are right. Search Console counts one impression per search that showed the site, and one per URL shown, so a search surfacing several of our pages counts once here and once per page there. The country and query tables aggregate at site level and match this total; the page and subfolder tables do not and are not meant to.
+The page table below sums to 319 impressions against the 124 above, a gap of 195. Both are right. Search Console counts one impression per search that showed the site, and one per URL shown, so a search surfacing several of our pages counts once here and once per page there. The country and query tables aggregate at site level and match this total; the page and subfolder tables do not and are not meant to.
 
-## Top 25 queries by impressions
+## Top 29 queries by impressions
 
 | Query | Clicks | Impressions | Avg. position |
 |---|---|---|---|
@@ -25,7 +25,9 @@ The page table below sums to 318 impressions against the 117 above, a gap of 201
 | selection process of ibps clerk | 0 | 4 | 76.5 |
 | rrb je mock test free | 0 | 3 | 9.0 |
 | rrb je test series | 0 | 3 | 17.0 |
+| online mock test free for students | 0 | 2 | 63.5 |
 | ssc mts mock test series | 0 | 2 | 81.5 |
+| take test | 0 | 2 | 91.0 |
 | -site:facebook.com -site:fb.me -site:youtube.com -site:youtu.be -site:youtube.be -site:twitter.com -site:instagram.com -site:tiktok.com -site:vm.tiktok.com -site:t.co -site:x.com -site:reddit.com ("social intelligence" or "socialintelligence") -"mentionlytics" -"ice" -"police" -"trump" -"hiring" -"hire" -"role" -"job" -"military" -"free speech" -"mentionlytics" -"ice" -"police" -"trump" -"hiring" -"hire" -"role" -"job" -"military" -"free speech" | 0 | 1 | 5.0 |
 | chsl syllabus | 0 | 1 | 34.0 |
 | composite time of 45 minutes meaning | 0 | 1 | 5.0 |
@@ -41,19 +43,21 @@ The page table below sums to 318 impressions against the 117 above, a gap of 201
 | ssc chsl tier 1 mock test | 0 | 1 | 22.0 |
 | ssc mts test series | 0 | 1 | 70.0 |
 | syllabus for ssc chsl | 0 | 1 | 29.0 |
+| tancet mock test for mba | 0 | 1 | 33.0 |
+| took test | 0 | 1 | 6.0 |
 
 ## By country
 
 | Country | Clicks | Impressions | Share | Avg. position |
 |---|---|---|---|---|
-| IND | 3 | 89 | 76.1% | 38.6 |
-| USA | 0 | 21 | 17.9% | 2.0 |
-| BRA | 0 | 2 | 1.7% | 5.5 |
-| BGD | 0 | 1 | 0.9% | 52.0 |
-| JOR | 0 | 1 | 0.9% | 11.0 |
-| PAK | 0 | 1 | 0.9% | 9.0 |
-| PHL | 0 | 1 | 0.9% | 92.0 |
-| SGP | 0 | 1 | 0.9% | 39.0 |
+| IND | 1 | 96 | 77.4% | 39.5 |
+| USA | 0 | 20 | 16.1% | 2.0 |
+| BRA | 0 | 3 | 2.4% | 19.7 |
+| JOR | 0 | 1 | 0.8% | 11.0 |
+| MAR | 0 | 1 | 0.8% | 80.0 |
+| PAK | 0 | 1 | 0.8% | 9.0 |
+| PHL | 0 | 1 | 0.8% | 92.0 |
+| SGP | 0 | 1 | 0.8% | 39.0 |
 
 ## By subfolder
 
@@ -66,7 +70,7 @@ so the rows sum to the total rather than double-counting.
 | `/ng/practice` | 0 | 0 | 0 | n/a |
 | `/in/logical-reasoning` | 0 | 0 | 0 | n/a |
 | `/ng/logical-reasoning` | 0 | 0 | 0 | n/a |
-| `/in` | 89 | 3 | 318 | 20.6 |
+| `/in` | 89 | 1 | 319 | 21.9 |
 | `/ng` | 0 | 0 | 0 | n/a |
 | `other` | 0 | 0 | 0 | n/a |
 
@@ -87,20 +91,19 @@ earns visibility, and it is what PHASE_4_DECISION.md judges.
 |---|---|---|---|
 | https://takemocktest.com/in/ibps-clerk/selection-process | 0 | 23 | 80.1 |
 | https://takemocktest.com/in/ibps-clerk/eligibility | 0 | 11 | 5.6 |
+| https://takemocktest.com/in | 0 | 10 | 32.0 |
+| https://takemocktest.com/in/blog/ca-foundation-vs-cma-foundation-which-to-start-with | 0 | 10 | 12.5 |
 | https://takemocktest.com/in/ibps-clerk | 0 | 10 | 2.4 |
-| https://takemocktest.com/in/blog/ca-foundation-vs-cma-foundation-which-to-start-with | 0 | 9 | 13.1 |
 | https://takemocktest.com/in/ibps-po/eligibility | 0 | 9 | 8.0 |
 | https://takemocktest.com/in/oet/mock-test | 0 | 8 | 5.5 |
 | https://takemocktest.com/in/acet | 0 | 6 | 3.7 |
 | https://takemocktest.com/in/blog/how-many-mock-tests-should-you-take | 0 | 6 | 10.3 |
-| https://takemocktest.com/in | 0 | 5 | 1.0 |
-| https://takemocktest.com/in/blog/time-management-during-the-exam | 2 | 4 | 13.8 |
+| https://takemocktest.com/in/blog/rbi-grade-b-vs-nabard-vs-sebi-vs-sidbi | 0 | 5 | 14.8 |
 | https://takemocktest.com/in/sbi-po | 1 | 4 | 7.0 |
 | https://takemocktest.com/in/bitsat/mock-test | 0 | 4 | 10.0 |
-| https://takemocktest.com/in/blog/ibps-po-vs-ssc-cgl-which-exam-suits-you | 0 | 4 | 25.8 |
-| https://takemocktest.com/in/blog/rbi-grade-b-vs-nabard-vs-sebi-vs-sidbi | 0 | 4 | 18.2 |
+| https://takemocktest.com/in/blog/sectional-lock-vs-composite-timer | 0 | 4 | 13.5 |
 | https://takemocktest.com/in/rrb-je | 0 | 4 | 27.8 |
-| https://takemocktest.com/in/blog/sectional-lock-vs-composite-timer | 0 | 3 | 17.7 |
+| https://takemocktest.com/in/blog/ibps-po-vs-ssc-cgl-which-exam-suits-you | 0 | 3 | 17.0 |
 | https://takemocktest.com/in/blog/spaced-repetition-how-to-actually-remember-what-you-study | 0 | 3 | 46.7 |
 | https://takemocktest.com/in/exam-calendar | 0 | 3 | 5.3 |
 | https://takemocktest.com/in/exams/management | 0 | 3 | 4.0 |
@@ -130,6 +133,7 @@ earns visibility, and it is what PHASE_4_DECISION.md judges.
 | https://takemocktest.com/in/blog/nda-vs-cds-vs-afcat-choosing-your-defence-entry | 0 | 1 | 61.0 |
 | https://takemocktest.com/in/blog/qualifying-vs-merit-sections-banking-exams | 0 | 1 | 51.0 |
 | https://takemocktest.com/in/blog/ssc-vs-banking-vs-railways-choosing-your-path | 0 | 1 | 56.0 |
+| https://takemocktest.com/in/blog/time-management-during-the-exam | 0 | 1 | 46.0 |
 | https://takemocktest.com/in/exam-updates/ibps-clerk-csa-15-main-result-chandigarh-2026 | 0 | 1 | 8.0 |
 | https://takemocktest.com/in/exam-updates/ibps-clerk-csa-16-notification-2026 | 0 | 1 | 2.0 |
 | https://takemocktest.com/in/exam-updates/rrb-je-cbt-2-tentative-exam-schedule-2026 | 0 | 1 | 6.0 |
