@@ -1,6 +1,6 @@
 # Backlinks report — takemocktest.com
 
-Generated 2026-11-30 19:58 UTC by `.github/workflows/backlinks-report.yml`.
+Generated 2026-12-07 20:31 UTC by `.github/workflows/backlinks-report.yml`.
 
 ## Bing Webmaster — connectivity check (verified sites)
 
